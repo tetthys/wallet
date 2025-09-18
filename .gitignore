@@ -1,0 +1,37 @@
+# Composer dependencies
+/vendor/
+/composer.lock
+
+# PHPUnit / Pest cache
+/.phpunit.result.cache
+/.pest.cache
+
+# PHPStan / Psalm cache
+/phpstan.cache
+/psalm.cache
+
+# Coverage reports
+/coverage/
+/clover.xml
+/.phpunit.cache
+
+# Logs & temp
+*.log
+*.cache
+*.tmp
+
+# IDE & Editor configs
+/.idea/
+/.vscode/
+/nbproject/
+/*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker artifacts
+/.docker
+/.env
+/.env.local
+/.env.test

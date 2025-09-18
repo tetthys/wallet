@@ -1,0 +1,17 @@
+# Minimal Docker setup for running Composer and Pest inside containers.
+services:
+  composer:
+    image: composer/composer:2
+    working_dir: /app
+    volumes:
+      - ./:/app
+    entrypoint: ["composer"]
+    # Example: docker compose run --rm composer install
+
+  php:
+    image: php:8.3-cli
+    working_dir: /app
+    volumes:
+      - ./:/app
+    # We only need CLI to run Pest (no extra extensions by default).
+    # Example: docker compose run --rm php php ./vendor/bin/pest -vv
